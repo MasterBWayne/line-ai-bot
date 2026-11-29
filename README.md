@@ -4,6 +4,29 @@ A daily companion that helps me find limiting beliefs, swap them for better ones
 
 My starting beliefs and their ratings are in [`data/beliefs.json`](data/beliefs.json). The number next to each one is **believability**: how true it feels right now, from 0 to 10.
 
+## Using the app
+
+**Phase 1 is built:** beliefs with 0–10 ratings, morning and night routines with if-then plans, evidence journal, bridge steps, SOS cards, and backup. There's no AI yet.
+
+### Put it online (one time, about 5 minutes)
+1. Go to [vercel.com/new](https://vercel.com/new) and import the `line-ai-bot` GitHub repo.
+2. Pick the branch `claude/affirmations-limiting-beliefs-app-kfwcnj`, or merge it into `main` first. Vercel detects Vite by itself: build command `npm run build`, output folder `dist`.
+3. Click **Deploy**. You get a link like `https://your-app.vercel.app`.
+
+### Install it on your iPhone
+1. Open the link in **Safari**.
+2. Tap **Share**, then **Add to Home Screen**, then **Add**.
+3. Always open it from the Home Screen icon. That keeps your data safe, and it works offline.
+4. Every so often: **Settings → Export backup**, and save the file to Files or iCloud Drive.
+
+### For developers
+```bash
+npm install
+npm run dev      # local dev server
+npm test         # rules + database tests
+npm run build    # production build in dist/
+```
+
 ---
 
 ## 1. What my own list already shows

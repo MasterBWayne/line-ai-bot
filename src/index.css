@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f6f1ea;
+  --color-paper: #fffdf9;
+  --color-ink: #2b2a28;
+  --color-muted: #77716a;
+  --color-line: #e6ddd1;
+  --color-pine: #2f5d50;
+  --color-pine-soft: #e3ece8;
+  --color-clay: #b8754a;
+  --color-clay-soft: #f5e6da;
+  --color-sky-soft: #e5edf5;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  --font-serif: "New York", "Iowan Old Style", Georgia, serif;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+input, textarea, select, button { font: inherit; }
+/* iOS zooms into inputs with text smaller than 16px. */
+input, textarea, select { font-size: 16px; }
+
+input[type="range"] { accent-color: var(--color-pine); }

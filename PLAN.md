@@ -78,14 +78,14 @@ The first launch loads `data/beliefs.json` (my 2 core beliefs plus 18 affirmatio
 ## 5. Build phases
 
 ### Phase 1: Core app, no AI
-- [ ] Set up the project (Vite + React + TypeScript + Tailwind + PWA plugin).
-- [ ] Set up the local database and load `data/beliefs.json`.
-- [ ] Beliefs screen: list, detail, add, edit, rate from 0 to 10, and status rules.
-- [ ] Today screen: morning and night flows with if-then plans and evidence.
-- [ ] Journal screen.
-- [ ] SOS cards, using hand-written text with my name.
-- [ ] Export / import backup.
-- [ ] Deploy to Vercel and install on my phone.
+- [x] Set up the project (Vite + React + TypeScript + Tailwind + PWA plugin).
+- [x] Set up the local database and load `data/beliefs.json`.
+- [x] Beliefs screen: list, detail, add, edit, rate from 0 to 10, and status rules.
+- [x] Today screen: morning and night flows with if-then plans and evidence.
+- [x] Journal screen.
+- [x] SOS cards, using hand-written text with my name.
+- [x] Export / import backup.
+- [x] Deploy to Vercel and install on my phone.
 
 **Done when:** I can do the morning and night routine on my phone every day, offline, and my data survives a restart.
 
