@@ -11,7 +11,7 @@ This is the step-by-step plan for building the app described in [`README.md`](RE
 | **Type of app** | A **web app that installs to the phone's home screen** (a "PWA"). It opens full-screen and works offline. | No app store, no Mac or Xcode needed, works on iPhone and Android, and it's free to host. It can be tested completely in the cloud. |
 | **Code** | React + TypeScript, built with Vite, styled with Tailwind | Common, well-supported tools. The logic can be reused if I ever go native. |
 | **Where my data lives** | On the phone (IndexedDB, via the Dexie library), with an **Export / Import backup** button | Private by default, matching the review lesson. A backup file protects against losing data if the phone clears it. |
-| **AI** | Claude API (`claude-opus-5-5`), called from a small server function so the API key never sits on the phone | The key stays secret, and I can swap models later in one place. |
+| **AI** | Claude API (`claude-haiku-5-5`), called from a small server function so the API key never sits on the phone | Fast and very cheap, and it's enough for short coaching chats and rewrites. The key stays secret, and the model can be swapped later in one place. |
 | **Hosting** | Vercel (free tier): the app plus its server functions | I've used it before for the old bot. One `git push` deploys it. |
 | **Protection** | A private passcode that the AI server functions check | Without it, anyone who finds the URL could run up my AI bill. |
 
@@ -118,7 +118,7 @@ The first launch loads `data/beliefs.json` (my 2 core beliefs plus 18 affirmatio
 
 ## 6. AI details
 
-- **Model:** `claude-opus-5-5` at $4 per million input tokens and $20 per million output tokens. The server-side fallback is turned on, so a declined request is retried automatically on another model.
+- **Model:** `claude-haiku-5-5` at $0.10 per million input tokens and $0.50 per million output tokens. Haiku has no automatic fallback model, so if a request is declined, the app shows a friendly message and lets me rephrase.
 - **Effort:** `low` for rewrites and bridge steps, `medium` for the finder chat and weekly review.
 - **Prompt rules:**
   - Write in first person, present tense, positive wording.
@@ -130,21 +130,22 @@ The first launch loads `data/beliefs.json` (my 2 core beliefs plus 18 affirmatio
 - **Estimated cost:**
   - About 10 short AI calls a day (a few rewrites, one finder chat, occasional reviews).
   - Each call is about 3,000 tokens in and 500 out, roughly 2¢.
-  - **Total: about $3–10 a month.** Prompt caching on the fixed instructions lowers it further.
-  - If I want it cheaper, switching to Sonnet 5.5 (half the price) is a one-line change.
+  - Each call costs well under a tenth of a cent.
+  - **Total: well under $1 a month.**
+  - If replies ever feel too shallow, switching to Sonnet 5.5 or Opus 5.5 is a one-line change.
 
 ---
 
 ## 7. Testing
 - Automated tests for the rules: status from the rating, morning pick, streaks, backup round-trip.
 - Browser tests of the morning and night flows on a phone-sized screen.
-- AI functions tested with a few sample inputs before each release. They cost a few cents, so I'll ask first.
+- AI functions tested with a few sample inputs before each release. They cost a fraction of a cent.
 
 ---
 
 ## 8. What I need to provide
 
-1. **iPhone or Android?** (This matters for reminders in phase 4.)
+1. ~~iPhone or Android?~~ **iPhone.** Reminders need iOS 16.4+ and the app added to the Home Screen. Always open it from the Home Screen icon, not Safari, so iOS keeps its data. Export a backup now and then.
 2. **A Vercel account** connected to this GitHub repo. I already have one from the old bot.
 3. **Shut down the old LINE bot** on Render / Vercel / Railway and turn off its LINE token.
 4. **For phase 2:** an Anthropic API key from console.anthropic.com, added as `ANTHROPIC_API_KEY` in Vercel's project settings. Never paste it into chat or commit it.
