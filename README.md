@@ -143,13 +143,6 @@ The AI summarizes my week: ratings that went up, evidence I logged, plans kept. 
 
 ---
 
-## 7. Suggested build order
+## 7. Build plan
 
-| Phase | What I get |
-|---|---|
-| **1. MVP** | Belief list (from `data/beliefs.json`), morning/night ritual with if-then plans, 0–10 ratings and routing, evidence journal. Works offline as a phone-installable web app. |
-| **2. AI** | Bridge beliefs, affirmation rewriter, limiting-belief finder, values writing prompts. |
-| **3. Smart** | Weekly review, goal-based suggestions, SOS cards, pattern detection. |
-| **4. Polish** | Own-voice recordings, reminders and widget, charts, graduation shelf. |
-
-**Tech idea:** a mobile-friendly web app that installs to the phone's home screen (no app store needed), data saved on the phone, and the Claude API for the AI features. It could become a native app later if needed.
+The step-by-step build plan is in [`PLAN.md`](PLAN.md).
