@@ -1,0 +1,37 @@
+{
+  "_notes": "Starting beliefs, copied from my list. 'believability' is how true it feels right now, from 0 to 10. null means not rated yet. 'action' is the small thing I do to back it up.",
+  "core_beliefs": [
+    {
+      "text": "I'm already enough as I am, with nothing to earn and nothing to prove.",
+      "replaces": "I have to earn my worth and prove myself.",
+      "believability": 0,
+      "theme": "worth"
+    },
+    {
+      "text": "I am open to receiving love, help, and good things, without earning them and without owing anything back.",
+      "replaces": "Good things have to be earned, and I owe something back for them.",
+      "believability": 0,
+      "theme": "receiving"
+    }
+  ],
+  "affirmations": [
+    { "text": "Rejection is information. It isn't a judgment of my worth.", "believability": 4.3, "theme": "worth" },
+    { "text": "Letting her give to me is a gift to her too.", "believability": 3.5, "theme": "receiving" },
+    { "text": "It's easy for me to start conversations, and fun to keep them going.", "believability": 4.2, "theme": "social" },
+    { "text": "I keep promises to myself, and that's where my confidence comes from.", "believability": 5.5, "theme": "discipline" },
+    { "text": "People feel better after talking to me, and they say yes because I truly help them.", "believability": 3.6, "theme": "social", "action": "Have one real conversation a day where I mostly listen." },
+    { "text": "I'm becoming the man who already lives my dream life.", "believability": 5.7, "theme": "identity" },
+    { "text": "I earn great money doing work I love, and it changes people's lives.", "believability": 6, "theme": "money", "action": "Do 25 minutes of focused work on the thing that actually brings in money." },
+    { "text": "Love is already inside me. A partner shares it with me; she doesn't hand it to me.", "believability": 7, "theme": "love" },
+    { "text": "I can take my time. Whether I really like someone matters more than whether she could be the one.", "believability": null, "theme": "love" },
+    { "text": "I can ask for what I want directly. Love doesn't need a scoreboard.", "believability": 6, "theme": "receiving" },
+    { "text": "I build a loving family with a woman who feels safe with me, and I feel safe with her.", "believability": null, "theme": "love", "action": "Be present and curious on my next date, without rushing where it's going." },
+    { "text": "Showing up imperfectly is how mastery is built.", "believability": null, "theme": "discipline" },
+    { "text": "I am safe to be seen, so I can act before I feel ready.", "believability": null, "theme": "worth" },
+    { "text": "I do the hard things first and let confidence follow.", "believability": null, "theme": "discipline" },
+    { "text": "I listen fully. I don't need to perform or fix anyone.", "believability": null, "theme": "social" },
+    { "text": "I can be playful, honest, and relaxed with anyone.", "believability": null, "theme": "social" },
+    { "text": "I am a man who shows up fully and keeps my word to myself.", "believability": null, "theme": "discipline", "action": "Do the ONE thing I planned before I open my phone." },
+    { "text": "I am enough right now, and I'm still growing.", "believability": null, "theme": "worth", "action": "When my self-talk turns harsh, say this, then take the smallest next step." }
+  ]
+}
