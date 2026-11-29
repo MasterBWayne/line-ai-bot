@@ -19,31 +19,69 @@ My starting beliefs and their ratings are in [`data/beliefs.json`](data/beliefs.
 
 ---
 
-## 2. Core features
+## 2. What the research says works
+
+| Finding | What it means for the app |
+|---|---|
+| **Repeating a positive statement you don't believe can make you feel worse.** People with low self-esteem who repeated "I'm a lovable person" felt worse afterward. People with high self-esteem felt only slightly better. ([Wood, Perunovic & Lee, 2009](https://pubmed.ncbi.nlm.nih.gov/19493324/)) | My 0-rated beliefs should **not** be repeated as plain affirmations yet. Anything rated below 4 switches to **bridge beliefs**, **evidence collecting** and **values writing** until it rises. |
+| **Writing about your values ("self-affirmation") has small but real effects** on well-being and behavior change across many studies ([health meta-analysis, 2015](https://pubmed.ncbi.nlm.nih.gov/25133846/); [well-being meta-analysis, 2025](https://pubmed.ncbi.nlm.nih.gov/41143765/)). Some famous classroom results did **not** hold up when repeated at scale ([large replication](https://pmc.ncbi.nlm.nih.gov/articles/PMC5403146)). | Add a short **values writing** exercise: why something I care about (family, honesty, helping people) matters to me. Expect a modest boost, not magic. |
+| **Thinking about your values *in the future* lights up the brain's self and reward areas more strongly** ([Cascio et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4814782)). | Prompts should look forward: *"How will honesty show up in the family you're building?"* |
+| **If-then plans ("If X happens, then I'll do Y") have a medium-to-large effect on reaching goals** (d = 0.65 across 94 studies) ([Gollwitzer & Sheeran, 2006](https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f)). | This is the strongest evidence I found. **Every affirmation gets an if-then plan**, e.g. *"If I unlock my phone in the morning, then I do my ONE thing first."* |
+| **Daydreaming only about the happy outcome lowers energy and effort** ([Kappes & Oettingen, 2011](https://www.psy.uni-hamburg.de/arbeitsbereiche/paedagogische-psychologie-und-motivation/personen/oettingen-gabriele/dokumente/kappes-oettingen-2011.pdf)). Pairing the wish with the obstacle and a plan (WOOP) works better. | Don't only "picture it as if it's already happening." Picture it, then name **what inner obstacle could get in the way**, then the if-then plan. |
+| **Picturing the *steps* beats picturing the *result*.** Students who pictured how they'd study got better grades than students who pictured getting an A ([Pham & Taylor, 1999](https://journals.sagepub.com/doi/10.1177/0146167299025002010)). | The visualization timer says *"Picture yourself doing it: starting the conversation, asking for what you want."* |
+| **Talking to yourself by name or as "you" calms emotions better than "I"** ([Kross et al., 2014](https://prod.lsa.umich.edu/lsa/news-events/all-news/lsa-in-the-news/research-by-lsa-psychologist-suggests-talking-to-oneself-in-thir.html)). | SOS cards for hard moments use my name: *"[Name], rejection is information. What did you learn?"* |
+| **Self-compassion after a failure drives more improvement than a self-esteem boost.** People who were kind to themselves studied longer after failing ([Breines & Chen, 2012](https://pubmed.ncbi.nlm.nih.gov/22645164/)). | On bad days the app responds with kindness and a next step, not a pep talk. |
+| **Habits take about 66 days on average (anywhere from 18 to 254), and missing one day doesn't break them** ([Lally et al., 2010](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit)). | Streaks don't reset after one missed day. Expect about two months before a belief feels automatic. |
+
+**In short:** affirmations alone are weak. Affirmations that I believe, plus collected evidence, plus a specific if-then action, plus kindness when I slip, are backed by much stronger evidence.
+
+---
+
+## 3. What users of other affirmation apps say
+
+These come from app store reviews and review sites. They're anecdotes, not studies, but the same themes keep coming up.
+
+| Theme | Source | Design rule for my app |
+|---|---|---|
+| Built-in affirmations feel **generic and repetitive** after a while, so people cancel. | [I Am app reviews](https://www.selfpause.com/resources/i-am-affirmations), [App Store](https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917?see-all=reviews&platform=ipad) | Everything is built from **my own beliefs and words**. The AI only suggests and never fills the app with filler. Show a different 3–5 each day. |
+| **Too many notifications** (one user counted about 10 a day). | [Fabulous reviews](https://www.healthline.com/healthy/fabulous-app-review), [App Store](https://apps.apple.com/dk/app/id1203637303?l=en-gb) | Only 2 reminders by default (morning and night). I choose the times, and they're easy to turn off. |
+| People love **recording affirmations in their own voice**. It feels strange at first, then "weirdly comforting." One complaint: reminders didn't play the recording. | [Bustle on ThinkUp](https://www.bustle.com/wellness/manifest-out-loud-thinkup-app-review), [ThinkUp App Store](https://apps.apple.com/app/id906660772) | Add own-voice recording, allow re-recording, and let reminders play my recording. |
+| People value a **gentle, no-pressure** app: "no streaks, no pressure." | [Finch reviews](https://apps.apple.com/gb/app/id1528595748) | Use a soft tone, keep streaks optional, and never send guilt messages. |
+| **Broken widgets, reminders that don't arrive, glitchy streak counters.** | [I Am reviews](https://worldsapps.com/reviews-i-am-daily-affirmations) | Keep it simple and reliable. A widget and reminders that always work beat many features. |
+| **Surprise charges, features moved behind a paywall.** | [I Am](https://play.google.com/store/apps/details?id=com.hrd.iam&hl=en_NZ), [Fabulous](https://habi.app/insights/fabulous-alternatives/) | Not an issue for a personal app. If I ever sell it: clear pricing and a reminder before any trial ends. |
+| **AI-written content feels irrelevant** to some users. | [I Am App Store reviews](https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917?see-all=reviews&platform=ipad) | The AI must use my own journal and beliefs, and I approve everything it writes before it's added. |
+
+---
+
+## 4. Core features (updated with the research)
 
 ### A. Daily ritual (morning and night, about 5 minutes)
 **Morning**
-1. Show 3 to 5 affirmations, not all 18. Pick the ones with the lowest believability plus anything that fits today, like a date or a sales call.
-2. Read each one slowly with a 10-second "picture it" timer.
-3. Choose **one action** to back up one affirmation today.
+1. Show 3 to 5 beliefs, not all 18. Pick the lowest-rated ones that are **4 or higher** (lower ones show their bridge step instead), plus anything that fits today, like a date or a sales call.
+2. For each one, use a **10-second picture-the-steps timer**: see yourself *doing* it, not just the happy result.
+3. **Name the obstacle:** "What inside me could get in the way today?" (Example: "I'll want to over-give so she likes me.")
+4. **Lock in one if-then plan:** "If ___, then I'll ___."
 
 **Night**
-1. Did I do the action? (yes/no)
+1. Did the if-then plan happen? (yes / partly / no)
 2. **Evidence:** "What happened today that proves one of these is true?"
 3. Re-rate one or two beliefs from 0 to 10.
+4. If it was a hard day, get a **self-compassion prompt** instead of a pep talk: *"What would you say to a friend who had this day?"*
 
-### B. Believability tracker
+### B. Believability tracker and routing
 - Rate each belief from 0 to 10 over time, with a small chart for each one.
-- **Graduation:** once a belief stays at 8 or higher for two weeks, it moves to a "Graduated" shelf and gets reviewed monthly instead of daily.
-- Count kept promises ("12 promises kept this week"). This is direct evidence for *"I keep promises to myself, and that's where my confidence comes from."*
+- **Routing based on the research:**
+  - **0–3:** don't repeat it as an affirmation. Work on the bridge step, collect evidence and do values writing.
+  - **4–7:** it's an active affirmation with an if-then plan.
+  - **8+ for about two months:** it **graduates** and gets reviewed monthly.
+- Count kept promises ("12 if-then plans kept this week"). This is direct evidence for *"I keep promises to myself, and that's where my confidence comes from."*
 
 ### C. Evidence journal (probably the most important feature)
-Repeating words helps a little. Collecting proof helps far more.
 - Each belief has its own list of evidence: moments it was true.
 - On low-score days, the app shows my own past evidence: *"On March 3rd she offered to pay and you let her. It felt good."*
 
-### D. Bridge beliefs (for anything scored 0 to 3)
-Going straight to "I'm already enough" when it feels like a 0 can feel like lying to myself. The AI creates steps in between:
+### D. Bridge beliefs (for anything rated 0 to 3)
+The AI creates steps that I can actually believe:
 1. "I'm willing to consider that I might be enough."
 2. "I'm learning that my worth isn't a transaction."
 3. "More and more, I let good things in without keeping score."
@@ -51,11 +89,16 @@ Going straight to "I'm already enough" when it feels like a 0 can feel like lyin
 
 I work on the step I can believe at 4 or higher, then move up.
 
+### E. Values writing (twice a week, 5 minutes)
+- Pick one value: family, honesty, helping people, growth or freedom.
+- Write about why it matters and how it'll show up in my future. The question looks forward, as the brain-scan research suggests.
+- This is aimed straight at the root belief: my worth comes from what I value and who I am, not from what I produce.
+
 ---
 
-## 3. AI features
+## 5. AI features
 
-### E. Limiting-belief finder (guided conversation)
+### F. Limiting-belief finder (guided conversation)
 I describe a moment where I felt stuck or bad. The AI asks questions one at a time, CBT-style:
 - What were you telling yourself in that moment?
 - What are you afraid it says about you?
@@ -64,47 +107,49 @@ I describe a moment where I felt stuck or bad. The AI asks questions one at a ti
 - What has believing it cost you?
 - What would you rather believe? (The AI drafts 3 options, and I pick or edit one.)
 
-It saves the result as **limiting belief → new belief → bridge steps → first action**.
+It saves the result as **limiting belief → new belief → bridge steps → obstacle → if-then plan**.
 
-### F. AI suggests new beliefs to work on
+### G. AI suggests new beliefs to work on
 - **From my goals:** I set goals (a loving family, great money from meaningful work, social ease, self-discipline). The AI suggests limiting beliefs that commonly block each goal, and I mark which ones feel true. Examples:
   - Sales: "Asking for money is pushy." / "If they say no, I failed."
   - Dating: "I have to be impressive to be chosen." / "If I need something, I'm too much."
   - Discipline: "I'll start when I feel ready."
-- **From my journal:** every week the AI reads my night check-ins and points out patterns: *"You wrote 'I should have…' 6 times this week. Want to look at the belief behind that?"*
-- **From my own words:** if I write something like "she'll leave if I'm not useful," it flags the belief and offers to run the finder (E).
+- **From my journal:** every week the AI points out patterns: *"You wrote 'I should have…' 6 times this week. Want to look at the belief behind that?"*
+- **I approve everything.** Nothing gets added without my OK, to avoid the "irrelevant AI content" problem from the reviews.
 
-### G. Affirmation rewriter
-Paste a rough version and it returns one in first person, present tense, positive wording, with a small action attached. It also fixes half-finished lines (like "I build a loving…").
+### H. Affirmation rewriter
+Paste a rough version and it returns:
+- one in first person, present tense, positive wording
+- a believability check ("This might feel like a 2. Want a bridge version?")
+- a suggested if-then plan
 
-### H. In-the-moment mode (SOS cards)
-Before or after a hard moment, pick a situation:
-- **Before a date:** the "I can take my time" and "safe to be seen" cards, plus one curiosity question to ask.
-- **Before a sales call:** "People feel better after talking to me…" and a reminder to listen first.
-- **After a rejection:** a 2-minute debrief. What information did I get? What did I do well? What will I try next time? This turns "Rejection is information" into a habit.
-- **When self-talk turns harsh:** "I am enough right now, and I'm still growing," then pick the smallest next step.
+### I. In-the-moment mode (SOS cards, using my name)
+- **Before a date:** *"[Name], you can take your time. Ask one curious question."*
+- **Before a sales call:** *"[Name], listen first. They say yes because you help."*
+- **After a rejection:** a 2-minute debrief. What information did you get? What did you do well? What will you try next time?
+- **When self-talk turns harsh:** a self-compassion line, then pick the smallest next step.
 
-### I. Weekly review
-The AI summarizes my week: ratings that went up, evidence I logged, promises kept. It then suggests one belief to graduate, one to focus on, and one new one to try.
+### J. Weekly review
+The AI summarizes my week: ratings that went up, evidence I logged, plans kept. It then suggests one belief to graduate, one to focus on, and one new one to try.
 
 ---
 
-## 4. Nice extras
-- **My own voice:** record my affirmations and play them back in the morning or before sleep. There could also be a text-to-speech option.
-- **Reminders** at set times, plus a home-screen widget showing today's single affirmation.
-- **Streaks with grace:** missing a day doesn't reset to zero, because "showing up imperfectly is how mastery is built."
-- **Future-self letter:** the AI helps me write a letter from "the man who already lives my dream life," and the app shows it once a week.
+## 6. Extras
+- **My own voice:** record affirmations, re-record them anytime, and have reminders play them.
+- **Gentle reminders:** 2 per day by default, at times I choose. Add a home-screen widget showing today's one belief and its if-then plan.
+- **Streaks with grace:** missing one day doesn't reset to zero.
+- **Future-self letter:** a letter from "the man who already lives my dream life." It includes how he handled the obstacles, not just the happy ending.
 - **Private by default:** the journal stays on my device, and only what I choose is sent to the AI.
 
 ---
 
-## 5. Suggested build order
+## 7. Suggested build order
 
 | Phase | What I get |
 |---|---|
-| **1. MVP** | Belief list (from `data/beliefs.json`), morning/night ritual, 0–10 ratings, evidence journal. Works offline as a phone-installable web app. |
-| **2. AI** | Affirmation rewriter, bridge beliefs, limiting-belief finder conversation. |
+| **1. MVP** | Belief list (from `data/beliefs.json`), morning/night ritual with if-then plans, 0–10 ratings and routing, evidence journal. Works offline as a phone-installable web app. |
+| **2. AI** | Bridge beliefs, affirmation rewriter, limiting-belief finder, values writing prompts. |
 | **3. Smart** | Weekly review, goal-based suggestions, SOS cards, pattern detection. |
-| **4. Polish** | Voice recordings, reminders and widget, charts, graduation shelf. |
+| **4. Polish** | Own-voice recordings, reminders and widget, charts, graduation shelf. |
 
 **Tech idea:** a mobile-friendly web app that installs to the phone's home screen (no app store needed), data saved on the phone, and the Claude API for the AI features. It could become a native app later if needed.
